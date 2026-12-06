@@ -29,4 +29,29 @@
 	// Scrolly.
 		$('.scrolly').scrolly();
 
+	// Drawing carousel.
+		var $drawingCarousel = $('.drawing-carousel');
+
+		$drawingCarousel.each(function() {
+			var $carousel = $(this),
+				$track = $carousel.find('.drawing-carousel-track'),
+				$slides = $track.find('.drawing-slide'),
+				currentSlide = 0;
+
+			function showSlide(index) {
+				if (index < 0) index = $slides.length - 1;
+				if (index >= $slides.length) index = 0;
+				currentSlide = index;
+				$track.css('transform', 'translateX(-' + (currentSlide * 100) + '%)');
+			}
+
+			$carousel.find('.drawing-carousel-prev').on('click', function() {
+				showSlide(currentSlide - 1);
+			});
+
+			$carousel.find('.drawing-carousel-next').on('click', function() {
+				showSlide(currentSlide + 1);
+			});
+		});
+
 })(jQuery);
