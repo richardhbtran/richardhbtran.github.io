@@ -1798,8 +1798,8 @@ input, select, textarea {
 		height: 22em;
 		margin-bottom: 1.25em;
 		overflow: hidden;
-		background: #eef0f2;
-		border: 1px solid #d8d8d8;
+		background: #17191c;
+		border: 1px solid #34383d;
 		color: #777;
 	}
 
@@ -2681,6 +2681,21 @@ input, select, textarea {
 		padding: 6em 0 4em 0 ;
 	}
 
+		.main.special {
+			padding-top: 3.5em;
+			padding-bottom: 1.53em;
+		}
+
+			.main.special .container-projects > header.major h1 {
+				font-size: 2.5em;
+				font-weight: 600;
+				margin-bottom: 0;
+			}
+
+			.main.special .container-projects > header.major:after {
+				margin-top: 0.75em;
+			}
+
 		.main.style1 {
 			background: #fff;
 		}
@@ -3274,6 +3289,14 @@ input, select, textarea {
 				padding: 3em 1.5em 1em 1.5em ;
 			}
 
+				.main.special {
+					padding-top: 3em;
+				}
+
+					.main.special .container-projects > header.major h1 {
+						font-size: 2em;
+					}
+
 		/* Header */
 
 			#header {
@@ -3310,6 +3333,11 @@ input, select, textarea {
 			.main {
 				padding: 2em 1.5em 0.1em 1.5em ;
 			}
+
+				.main.special {
+					padding-top: 2em;
+					padding-bottom: 0;
+				}
 
 		/* Header */
 
